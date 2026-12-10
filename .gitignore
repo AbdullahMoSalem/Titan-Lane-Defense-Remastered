@@ -1,0 +1,20 @@
+# Compiled output
+bin/
+*.class
+*.jar
+
+# Course-provided tests and briefs
+src/game/tests/
+*.pdf
+
+# IDE
+.settings/
+.project
+.classpath
+.idea/
+*.iml
+
+# macOS
+.DS_Store
+._*
+__MACOSX/
